@@ -10,7 +10,7 @@
     "@datagraphics/baker": "^0.47.7",
     "@datagraphics/delivery": "^0.6.0",
     "@types/d3-fetch": "^3.0.7",
-    "d3-fetch": "^3.0.1",
+    "d3-fetch": "^3.0.2",
     "intersection-observer": "^0.12.0",
     "markdown-it": "^14.1.1",
     "slugify": "^1.6.9",
@@ -22,7 +22,7 @@
     "@types/node": "^25.6.0",
     "@vercel/git-hooks": "^1.0.0",
     "lint-staged": "^16.4.0",
-    "prettier": "^3.8.3"
+    "prettier": "^3.10.3"
   },
   "prettier": "@datagraphics/prettier-config",
   "lint-staged": {

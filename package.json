@@ -13,16 +13,16 @@
     "d3-fetch": "^3.0.1",
     "intersection-observer": "^0.12.0",
     "markdown-it": "^14.1.1",
-    "slugify": "^1.6.6",
+    "slugify": "^1.6.9",
     "svelte": "^4.2.19",
     "svelte-material-icons": "^3.0.5"
   },
   "devDependencies": {
     "@datagraphics/prettier-config": "^2.0.0",
-    "@types/node": "^25.3.3",
+    "@types/node": "^25.6.0",
     "@vercel/git-hooks": "^1.0.0",
-    "lint-staged": "^16.3.1",
-    "prettier": "^3.8.1"
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.8.3"
   },
   "prettier": "@datagraphics/prettier-config",
   "lint-staged": {

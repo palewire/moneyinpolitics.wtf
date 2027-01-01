@@ -57,7 +57,7 @@
       ></div
     ></div
   ></div
-  ><div class="footnotes"><a href="{repo}/commits/main/_data/dictionary/{data.slug}.yaml">Changelog</a></div
+  ><div class="footnotes"><a href="{repo}/commits/main/_data/dictionary/{data.fileName}">Changelog</a></div
   ><div class="card card--detail card--about"
     ><div class="card--headline"><a href="/about/">About</a></div
     ><div class="card--body"

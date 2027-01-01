@@ -7,12 +7,14 @@ import { stripMarkdown } from '../../lib/slugify.js';
 export const entries = () => [...pages.keys()].map((slug) => ({ slug }));
 
 export const load = ({ params }) => {
-  const entry = pages.get(params.slug);
-  if (!entry) {
+  const page = pages.get(params.slug);
+  if (!page) {
     error(404, 'Not found');
   }
+  const { entry, fileName } = page;
   return {
     slug: params.slug,
+    fileName,
     word: entry.word,
     type: entry.type,
     description: stripMarkdown(entry.definition_list[0].text),

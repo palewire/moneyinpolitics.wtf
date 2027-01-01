@@ -32,6 +32,9 @@ function check(entry, path) {
 
 const names = new Set();
 
+/** The YAML file name each entry came from. */
+const fileNames = new Map();
+
 /** Every dictionary entry, in file name order. */
 export const dictionary = Object.keys(files)
   .sort()
@@ -41,16 +44,24 @@ export const dictionary = Object.keys(files)
       throw new Error(`Two files are named ${name}: keep only one of them`);
     }
     names.add(name);
-    return check(yaml.load(files[path], { filename: path }), path);
+    const entry = check(yaml.load(files[path], { filename: path }), path);
+    fileNames.set(entry, path.split('/').pop());
+    return entry;
   });
 
-/**
- * Entries by URL slug. If two files define the same word, the one whose file
- * name sorts last gets the page.
- */
-export const pages = new Map(
-  dictionary.map((entry) => [slugify(entry.word), entry]),
-);
+/** Entries by URL slug, each with the name of its file. */
+export const pages = new Map();
+
+for (const entry of dictionary) {
+  const slug = slugify(entry.word);
+  if (pages.has(slug)) {
+    const other = pages.get(slug).fileName;
+    throw new Error(
+      `${other} and ${fileNames.get(entry)} both make the page /${slug}/: keep only one of them`,
+    );
+  }
+  pages.set(slug, { entry, fileName: fileNames.get(entry) });
+}
 
 /** Site-wide settings. */
 export const meta = archieml.load(metaSource);

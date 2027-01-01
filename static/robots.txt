@@ -1,1 +1,3 @@
-User-agent: * Disallow: Sitemap: https://moneyinpolitics.wtf/sitemap.xml
+User-agent: *
+Disallow:
+Sitemap: https://moneyinpolitics.wtf/sitemap.xml

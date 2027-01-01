@@ -27,9 +27,9 @@
   const filtered = $derived(
     items.filter((x) => x.word.toLowerCase().includes(val.toLowerCase())),
   );
-  const hide = $derived(
-    (filtered.length == 0 || filtered.length == items.length) && !displayAll,
-  );
+  // Word and About pages show the list only during a search, including one with
+  // no results, so the request card can appear.
+  const hide = $derived(!val && !displayAll);
   $effect(() => {
     const searching = Boolean(val);
     cardList.forEach((e) => e.classList.toggle('display-none', searching));

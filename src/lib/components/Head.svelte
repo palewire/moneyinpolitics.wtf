@@ -2,8 +2,8 @@
   let { title, description, path, siteName, locale, image, socialTitle = title } = $props();
 
   const site = 'https://moneyinpolitics.wtf/';
-  // The repeated domain matches what the site has always published here.
-  const url = $derived(`${site}moneyinpolitics.wtf${path}`);
+  // `path` starts with a slash and `site` ends with one.
+  const url = $derived(`${site}${path.slice(1)}`);
 </script>
 
 <svelte:head>

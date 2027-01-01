@@ -10,7 +10,7 @@ moneyinpolitics.wtf is a static site built with [SvelteKit](https://svelte.dev/d
 - Workflows pin actions to commit SHAs, use least-privilege permissions, and set `persist-credentials: false`.
 - The page templates in `src/` keep HTML tags touching on purpose. A space or line break between two tags can show up on the page.
 - Files in `static/` are published at the same path. The images and fonts keep the file names they have always had, because other sites link to them. If you replace `social.png`, give it a new name and update `social_image` in `_data/meta.aml`.
-- The canonical and share links repeat the domain (`moneyinpolitics.wtf/moneyinpolitics.wtf/`). This copies what the site already published; see `src/lib/components/Head.svelte`.
+- Each word gets one file. The build stops if two files would publish the same page.
 
 ## Maintenance policy
 

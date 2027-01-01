@@ -90,6 +90,9 @@ typings/
 # build directory
 _dist
 
+# SvelteKit working files
+.svelte-kit/
+
 # Jupyter notebooks checkpoints
 .ipynb_checkpoints
 */.ipynb_checkpoints/*

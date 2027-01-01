@@ -17,7 +17,7 @@ This project is governed by a [Code of Conduct](CODE_OF_CONDUCT.md). By particip
 
 ## About this site
 
-This site is run by [Ben Welsh](https://palewi.re/who-is-ben-welsh/). You can reach him at [b@palewi.re](mailto:b@palewi.re). It is a static site constructing using the [`baker`](https://github.com/datadesk/baker) framework and published via [GitHub Pages](https://pages.github.com/).
+This site is run by [Ben Welsh](https://palewi.re/who-is-ben-welsh/). You can reach him at [b@palewi.re](mailto:b@palewi.re). It is a static site built with [SvelteKit](https://svelte.dev/docs/kit) and published via [GitHub Pages](https://pages.github.com/).
 
 ## How definitions are stored
 
@@ -101,7 +101,7 @@ You can report mistakes and suggest changes to existing definitions by editing t
 
 First, [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) the repository. [Clone it](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) on your computer or [open it in GitHub Codespaces](https://docs.github.com/en/codespaces/getting-started/quickstart).
 
-Now ensure the dependencies are installed. You will need [Node.js](https://nodejs.org/en/) version 14.x or above and the [node package manager](<https://en.wikipedia.org/wiki/Npm_(software)>) for this to work.
+Now ensure the dependencies are installed. You will need [Node.js](https://nodejs.org/en/) version 22.17 or above and the [node package manager](<https://en.wikipedia.org/wiki/Npm_(software)>) for this to work.
 
 ```bash
 npm install
@@ -113,4 +113,10 @@ Start the test server
 npm start
 ```
 
-Visit [`localhost:3000`](https://localhost:3000/) in your browser, where you should see the site rendered. As you make changes to the files they should appear on the site. As with any other repository, you can commit your edits, push to your fork and submit a pull request.
+Visit [`localhost:3000`](http://localhost:3000/) in your browser, where you should see the site rendered. As you make changes to the files they should appear on the site. To check that the whole site still builds, run:
+
+```bash
+npm run build
+```
+
+The finished site is written to the `_dist` folder. As with any other repository, you can commit your edits, push to your fork and submit a pull request.

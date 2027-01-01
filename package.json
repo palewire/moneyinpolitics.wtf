@@ -2,32 +2,34 @@
   "name": "page-template",
   "private": true,
   "scripts": {
-    "build": "NODE_ENV=production bake build --config",
+    "build": "vite build",
     "git-pre-commit": "lint-staged",
-    "start": "NODE_ENV=development bake serve --config"
-  },
-  "dependencies": {
-    "@datagraphics/baker": "^0.47.7",
-    "@datagraphics/delivery": "^0.6.0",
-    "@types/d3-fetch": "^3.0.7",
-    "d3-fetch": "^3.0.2",
-    "intersection-observer": "^0.12.0",
-    "markdown-it": "^14.1.1",
-    "slugify": "^1.6.9",
-    "svelte": "^4.2.19",
-    "svelte-material-icons": "^3.0.5"
+    "preview": "vite preview --port 3000",
+    "start": "vite dev --port 3000"
   },
   "devDependencies": {
     "@datagraphics/prettier-config": "^2.0.0",
-    "@types/node": "^25.6.0",
+    "@sveltejs/adapter-static": "^4.0.3",
+    "@sveltejs/kit": "^3.7.1",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@vercel/git-hooks": "^1.0.0",
+    "archieml": "^0.4.2",
+    "js-yaml": "^4.3.0",
     "lint-staged": "^16.4.0",
-    "prettier": "^3.10.3"
+    "markdown-it": "^14.1.1",
+    "prettier": "^3.10.3",
+    "sass": "^1.97.3",
+    "svelte": "^5.64.0",
+    "vite": "^8.4.6"
   },
   "prettier": "@datagraphics/prettier-config",
   "lint-staged": {
     "*.{js,md,scss}": [
       "prettier --write"
     ]
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
   }
 }

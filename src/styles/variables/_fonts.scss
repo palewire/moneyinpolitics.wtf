@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;700&display=swap');
+
+@font-face {
+  font-family: 'Wremena';
+  src: url('/assets/fonts/WremenaRegular/WremenaRegular.f07fcec2.woff')
+    format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Wremena';
+  src: url('/assets/fonts/WremenaLight/WremenaLight.5f3ebd09.woff')
+    format('woff');
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Wremena';
+  src: url('/assets/fonts/WremenaBold/WremenaBold.8ab667b3.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
+
+$font-family-serif: 'Wremena', serif;
+$font-family-sans: 'IBM Plex Sans', sans-serif;
+$font-family-mono: 'IBM Plex Mono', monospace;
+
+$font-family-headline: $font-family-serif;
+$font-family-body: $font-family-sans;
+$font-family-table: $font-family-mono;
+
+$font-weight-headline: 700;
+$font-weight-body: 400;
